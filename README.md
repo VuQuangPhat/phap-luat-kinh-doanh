@@ -1,1 +1,14 @@
-# phap-luat-kinh-doanh
+# Pháp luật kinh doanh
+
+Trang học cụm Doanh nghiệp – thương mại (8 môn: Chủ thể KD, Luật Thương mại, Cạnh tranh, Thương mại điện tử, Đầu tư, Đấu thầu, Ngân hàng, Trái phiếu). Đợt 1: môn Chủ thể KD (Kiến thức 3 tầng, Nhận định, Case study 21 tình huống).
+
+- App: https://vuquangphat.github.io/Phap-luat-kinh-doanh/
+- Bộ não dữ liệu: Google Sheet `1djUeu4HSqTMoz1_3OrRs-QYK4BWd163fdCTwTdsP3nA` (tab MUC, NOI_DUNG, CSPL, HUONG_DAN)
+
+## Quy tắc
+- Sửa nội dung ở Sheet, không sửa cứng trong `index.html`.
+- Trang đọc Sheet qua gviz CSV (Sheet phải để "Bất kỳ ai có đường liên kết – Người xem"); không đọc được thì dùng bản lưu nhúng trong `<script id="snap">`.
+- Đáp án chấm theo văn bản hiện hành; mỗi căn cứ gắn nhãn "quy định rõ" / "quan điểm hoặc thực tiễn áp dụng" / "chưa xác minh".
+- Câu hỏi giảng viên giữ nguyên văn.
+- Bài tập (`loai = bai_tap`): thẻ tách bằng dòng `---`, đáp án sau dòng `>>>`, hiện trong "Xem đáp án".
+- Sửa CSS phải kiểm tra lại toàn trang ở 360, 768, 1440, 2560 px.
