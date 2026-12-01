@@ -18,6 +18,7 @@ header p{margin:0;color:var(--mute);font-size:.95rem}
 .bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);margin:14px 0 6px;padding:8px 0 6px}
 .srow{display:flex;gap:8px;align-items:center}
 #q{flex:1 1 auto;min-width:0;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+a.btn{text-decoration:none}
 .btn{flex:0 0 auto;font:inherit;font-size:.85rem;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--acc);cursor:pointer;white-space:nowrap}
 nav{display:flex;flex-wrap:wrap;gap:6px;overflow-x:auto;scrollbar-width:thin;margin-top:8px;padding-bottom:2px}
 nav .lb{flex:0 0 auto;font-size:.75rem;color:var(--mute);align-self:center;margin-left:4px;text-transform:uppercase;letter-spacing:.03em}
@@ -203,7 +204,7 @@ footer{margin-top:28px;font-size:.85rem;color:var(--mute)}
 <div class="bar">
  <div class="srow">
   <input id="q" type="search" placeholder="Tìm: góp vốn, CSHHL, Điều 167, giải thể…" autocomplete="off">
-  <button class="btn x" id="openAll">Mở hết</button><button class="btn x" id="closeAll">Thu gọn</button>
+  <button class="btn x" id="openAll">Mở hết</button><button class="btn x" id="closeAll">Thu gọn</button><a class="btn" id="brain" target="_blank" rel="noopener" title="Mở Google Sheet bộ não">Bộ não ↗</a>
  </div>
  <div class="tf" id="tf"></div>
  <nav id="nav"></nav>
@@ -416,7 +417,8 @@ function bind(){
  let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>search(e.target.value),200)});
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();const id=a.getAttribute('href').slice(1);if($('#q').value&&!(document.getElementById(id)?.closest('.hide')===null)){$('#q').value='';search('')}openTo(id);history.replaceState(null,'','#'+id)}
   const k=e.target.closest('.chips button');if(k){$('#q').value=k.dataset.k;search(k.dataset.k);window.scrollTo({top:0,behavior:'smooth'})}});
- $('#openAll').onclick=()=>document.querySelectorAll('#main details.sec').forEach(d=>d.open=true);
+ $('#brain').href='https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/edit';
+$('#openAll').onclick=()=>document.querySelectorAll('#main details.sec').forEach(d=>d.open=true);
  $('#closeAll').onclick=()=>document.querySelectorAll('#main details.sec').forEach(d=>d.open=d.id==='tra-nhanh');
  $('#top').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
  if(location.hash)setTimeout(()=>openTo(location.hash.slice(1)),50);

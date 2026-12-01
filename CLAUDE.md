@@ -2,7 +2,7 @@
 
 Trang học cụm Doanh nghiệp – thương mại (8 môn: Chủ thể KD, Luật Thương mại, Cạnh tranh, Thương mại điện tử, Đầu tư, Đấu thầu, Ngân hàng, Trái phiếu). Đợt 1: môn Chủ thể KD (Kiến thức 3 tầng, Nhận định, Case study 21 tình huống).
 
-- App: https://vuquangphat.github.io/Phap-luat-kinh-doanh/
+- App: https://vuquangphat.github.io/phap-luat-kinh-doanh/
 - Bộ não dữ liệu: Google Sheet `1djUeu4HSqTMoz1_3OrRs-QYK4BWd163fdCTwTdsP3nA` (tab MUC, NOI_DUNG, CSPL, HUONG_DAN)
 
 ## Quy tắc
