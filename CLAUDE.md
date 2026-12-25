@@ -8,6 +8,8 @@ Trang học cụm Doanh nghiệp – thương mại (8 môn: Chủ thể KD, Lu�
 ## Quy tắc
 - Sửa nội dung ở Sheet, không sửa cứng trong `index.html`.
 - Trang đọc Sheet qua gviz CSV (Sheet phải để "Bất kỳ ai có đường liên kết – Người xem"); không đọc được thì dùng bản lưu nhúng trong `<script id="snap">`.
+- Phần đọc Sheet dùng bộ đọc chung (LT-09, 25/12/2026): `/Ky-nang-lap-luan-phap-ly/bo-doc/bo-doc.js` (xem CLAUDE.md repo Ky-nang-lap-luan-phap-ly). Trang chỉ khai `SHEET_ID`, `CUM='DNTM'`, `TABS`. Không chép lại hàm đọc vào trang.
+- Liên kết sâu: `#mã nhóm`, `#mã mục`, `#ND-…`, `#CS-…`. Kiểm liên kết gãy: mở trang với `?kiem=1`. Chữ dạng DS:mã, KN:mã thành liên kết sang trang cụm đó.
 - Đáp án chấm theo văn bản hiện hành; mỗi căn cứ gắn nhãn "quy định rõ" / "quan điểm hoặc thực tiễn áp dụng" / "chưa xác minh".
 - Câu hỏi giảng viên giữ nguyên văn.
 - Bài tập (`loai = bai_tap`): thẻ tách bằng dòng `---`, đáp án sau dòng `>>>`, hiện trong "Xem đáp án".
